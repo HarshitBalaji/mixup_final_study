@@ -125,5 +125,3 @@ The code does not demonstrate that Mixup improves accuracy. That requires real t
 - `mixup_final/cli.py`: manual commands
 - `mixup_final/plots.py`: charts
 - `tests/`: automated tests
-# mixup_final_study
-# mixup_final_study
