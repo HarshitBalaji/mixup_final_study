@@ -1,0 +1,101 @@
+ .gitignore                                                                       |    33 [32m+[m
+ FINAL_PROTOCOL.md                                                                |    69 [32m+[m
+ MANUAL_STAGES.md                                                                 |   153 [32m+[m
+ mixup_final/__init__.py                                                          |     2 [32m+[m
+ mixup_final/cli.py                                                               |   290 [32m+[m
+ mixup_final/data.py                                                              |   110 [32m+[m
+ mixup_final/intrusion.py                                                         |   112 [32m+[m
+ mixup_final/metrics.py                                                           |    55 [32m+[m
+ mixup_final/mixing.py                                                            |    55 [32m+[m
+ mixup_final/model.py                                                             |    30 [32m+[m
+ mixup_final/plots.py                                                             |    46 [32m+[m
+ mixup_final/report.py                                                            |   138 [32m+[m
+ mixup_final/train.py                                                             |   308 [32m+[m
+ requirements.txt                                                                 |     8 [32m+[m
+ tests/test_study.py                                                              |   108 [32m+[m
+ workspace/protocol_lock.json                                                     |    37 [32m+[m
+ workspace/reports/calibration/per_run.csv                                        |    49 [32m+[m
+ workspace/reports/calibration/summary.csv                                        |    25 [32m+[m
+ workspace/reports/final/cifar10/100pct/status.json                               |     5 [32m+[m
+ workspace/reports/final/cifar10/100pct/validation_aggregate.csv                  |     5 [32m+[m
+ workspace/reports/final/cifar10/100pct/validation_pairs.csv                      |     5 [32m+[m
+ workspace/reports/final/cifar10/100pct/validation_per_run.csv                    |    17 [32m+[m
+ workspace/reports/final/cifar10/10pct/status.json                                |     5 [32m+[m
+ workspace/reports/final/cifar10/10pct/validation_aggregate.csv                   |     5 [32m+[m
+ workspace/reports/final/cifar10/10pct/validation_pairs.csv                       |     5 [32m+[m
+ workspace/reports/final/cifar10/10pct/validation_per_run.csv                     |    17 [32m+[m
+ workspace/reports/final/cifar10/25pct/status.json                                |     5 [32m+[m
+ workspace/reports/final/cifar10/25pct/validation_aggregate.csv                   |     5 [32m+[m
+ workspace/reports/final/cifar10/25pct/validation_pairs.csv                       |     5 [32m+[m
+ workspace/reports/final/cifar10/25pct/validation_per_run.csv                     |    17 [32m+[m
+ workspace/reports/final/cifar10/50pct/status.json                                |     5 [32m+[m
+ workspace/reports/final/cifar10/50pct/validation_aggregate.csv                   |     5 [32m+[m
+ workspace/reports/final/cifar10/50pct/validation_pairs.csv                       |     5 [32m+[m
+ workspace/reports/final/cifar10/50pct/validation_per_run.csv                     |    17 [32m+[m
+ workspace/reports/final/cifar10/5pct/status.json                                 |     5 [32m+[m
+ workspace/reports/final/cifar10/5pct/validation_aggregate.csv                    |     5 [32m+[m
+ workspace/reports/final/cifar10/5pct/validation_pairs.csv                        |     5 [32m+[m
+ workspace/reports/final/cifar10/5pct/validation_per_run.csv                      |    17 [32m+[m
+ workspace/reports/final/fashion_mnist/100pct/status.json                         |     5 [32m+[m
+ workspace/reports/final/fashion_mnist/100pct/validation_aggregate.csv            |     5 [32m+[m
+ workspace/reports/final/fashion_mnist/100pct/validation_pairs.csv                |     5 [32m+[m
+ workspace/reports/final/fashion_mnist/100pct/validation_per_run.csv              |    17 [32m+[m
+ workspace/reports/final/fashion_mnist/10pct/status.json                          |     5 [32m+[m
+ workspace/reports/final/fashion_mnist/10pct/validation_aggregate.csv             |     5 [32m+[m
+ workspace/reports/final/fashion_mnist/10pct/validation_pairs.csv                 |     5 [32m+[m
+ workspace/reports/final/fashion_mnist/10pct/validation_per_run.csv               |    17 [32m+[m
+ workspace/reports/final/fashion_mnist/25pct/status.json                          |     5 [32m+[m
+ workspace/reports/final/fashion_mnist/25pct/validation_aggregate.csv             |     5 [32m+[m
+ workspace/reports/final/fashion_mnist/25pct/validation_pairs.csv                 |     5 [32m+[m
+ workspace/reports/final/fashion_mnist/25pct/validation_per_run.csv               |    17 [32m+[m
+ workspace/reports/final/fashion_mnist/50pct/status.json                          |     5 [32m+[m
+ workspace/reports/final/fashion_mnist/50pct/validation_aggregate.csv             |     5 [32m+[m
+ workspace/reports/final/fashion_mnist/50pct/validation_pairs.csv                 |     5 [32m+[m
+ workspace/reports/final/fashion_mnist/50pct/validation_per_run.csv               |    17 [32m+[m
+ workspace/reports/final/fashion_mnist/5pct/status.json                           |     5 [32m+[m
+ workspace/reports/final/fashion_mnist/5pct/validation_aggregate.csv              |     5 [32m+[m
+ workspace/reports/final/fashion_mnist/5pct/validation_pairs.csv                  |     5 [32m+[m
+ workspace/reports/final/fashion_mnist/5pct/validation_per_run.csv                |    17 [32m+[m
+ workspace/reports/holdout_audit.json                                             |    42 [32m+[m
+ workspace/reports/holdout_final_combined/aggregate.csv                           |    45 [32m+[m
+ workspace/reports/holdout_final_combined/cifar10_accuracy.png                    |   Bin [31m0[m -> [32m108221[m bytes
+ workspace/reports/holdout_final_combined/cifar10_paired_differences.png          |   Bin [31m0[m -> [32m110520[m bytes
+ workspace/reports/holdout_final_combined/fashion_mnist_accuracy.png              |   Bin [31m0[m -> [32m105547[m bytes
+ workspace/reports/holdout_final_combined/fashion_mnist_paired_differences.png    |   Bin [31m0[m -> [32m98763[m bytes
+ workspace/reports/holdout_final_combined/paired_differences.csv                  |    45 [32m+[m
+ workspace/reports/holdout_final_combined/per_run.csv                             |   177 [32m+[m
+ workspace/reports/holdout_per_run.csv                                            |   177 [32m+[m
+ workspace/reports/intrusion/cifar10/10pct/seed0/examples.csv                     |   501 [32m+[m
+ workspace/reports/intrusion/cifar10/10pct/seed0/summary.json                     |    11 [32m+[m
+ workspace/reports/intrusion/cifar10/5pct/seed0/examples.csv                      |   501 [32m+[m
+ workspace/reports/intrusion/cifar10/5pct/seed0/summary.json                      |    11 [32m+[m
+ workspace/reports/intrusion/fashion_mnist/10pct/seed0/examples.csv               |   501 [32m+[m
+ workspace/reports/intrusion/fashion_mnist/10pct/seed0/summary.json               |    11 [32m+[m
+ workspace/reports/intrusion/fashion_mnist/5pct/seed0/examples.csv                |   501 [32m+[m
+ workspace/reports/intrusion/fashion_mnist/5pct/seed0/summary.json                |    11 [32m+[m
+ workspace/reports/locality_comparison/paired_differences.csv                     |     5 [32m+[m
+ workspace/reports/locality_comparison/per_run.csv                                |    57 [32m+[m
+ workspace/reports/validation_final_combined/aggregate.csv                        |    41 [32m+[m
+ workspace/reports/validation_final_combined/cifar10_accuracy.png                 |   Bin [31m0[m -> [32m98177[m bytes
+ workspace/reports/validation_final_combined/cifar10_paired_differences.png       |   Bin [31m0[m -> [32m104267[m bytes
+ workspace/reports/validation_final_combined/fashion_mnist_accuracy.png           |   Bin [31m0[m -> [32m100328[m bytes
+ workspace/reports/validation_final_combined/fashion_mnist_paired_differences.png |   Bin [31m0[m -> [32m94180[m bytes
+ workspace/reports/validation_final_combined/paired_differences.csv               |    41 [32m+[m
+ workspace/reports/validation_final_combined/per_run.csv                          |   161 [32m+[m
+ workspace/reports/validation_variant_combined/aggregate.csv                      |     5 [32m+[m
+ workspace/reports/validation_variant_combined/per_run.csv                        |    17 [32m+[m
+ workspace/reports/variant/cifar10/10pct/status.json                              |     5 [32m+[m
+ workspace/reports/variant/cifar10/10pct/validation_aggregate.csv                 |     2 [32m+[m
+ workspace/reports/variant/cifar10/10pct/validation_per_run.csv                   |     5 [32m+[m
+ workspace/reports/variant/cifar10/5pct/status.json                               |     5 [32m+[m
+ workspace/reports/variant/cifar10/5pct/validation_aggregate.csv                  |     2 [32m+[m
+ workspace/reports/variant/cifar10/5pct/validation_per_run.csv                    |     5 [32m+[m
+ workspace/reports/variant/fashion_mnist/10pct/status.json                        |     5 [32m+[m
+ workspace/reports/variant/fashion_mnist/10pct/validation_aggregate.csv           |     2 [32m+[m
+ workspace/reports/variant/fashion_mnist/10pct/validation_per_run.csv             |     5 [32m+[m
+ workspace/reports/variant/fashion_mnist/5pct/status.json                         |     5 [32m+[m
+ workspace/reports/variant/fashion_mnist/5pct/validation_aggregate.csv            |     2 [32m+[m
+ workspace/reports/variant/fashion_mnist/5pct/validation_per_run.csv              |     5 [32m+[m
+ workspace/splits/cifar10_manifest.json                                           | 50012 [32m+++++++++++++++++++++++++++++++++++++[m
+ workspace/splits/fashion_mnist_manifest.json                                     | 60012 [32m+++++++++++++++++++++++++++++++++++++++++++++[m
+ 100 files changed, 114881 insertions(+)
