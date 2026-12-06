@@ -1,0 +1,11 @@
+{
+  "dataset": "fashion_mnist",
+  "fraction": 5,
+  "seed": 0,
+  "n": 500,
+  "alpha": 0.05,
+  "median_clean_nn_distance": 0.15308921039104462,
+  "third_class_rate": 0.158,
+  "intrusion_proxy_rate": 0.02,
+  "warning": "This is an exploratory feature-space proxy, not proof of manifold intrusion."
+}

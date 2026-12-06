@@ -1,0 +1,2 @@
+condition,runs,accuracy_mean,accuracy_sd,f1_mean,nll_mean,ece_mean,brier_mean,best_epoch_mean
+local_mixup,4,79.75,2.006932429798721,79.41379838703213,0.5830595345473828,0.0658310060078899,0.28285954781071915,25.75

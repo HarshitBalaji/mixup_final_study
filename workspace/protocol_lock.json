@@ -1,0 +1,37 @@
+{
+  "protocol_version": 1,
+  "epochs": 30,
+  "alpha": {
+    "cifar10": 0.05,
+    "fashion_mnist": 0.05
+  },
+  "lr": 0.01,
+  "batch_size": 128,
+  "momentum": 0.9,
+  "weight_decay": 0.0005,
+  "workers": 2,
+  "neighbor_k": 5,
+  "seeds": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "fractions": [
+    5,
+    10,
+    25,
+    50,
+    100
+  ],
+  "conditions": [
+    "none",
+    "ordinary",
+    "mixup_only",
+    "mixup_ordinary"
+  ],
+  "local_variant": true,
+  "split_policy": "89 percent train pool, 1 percent fixed val, 10 percent new holdout from original training set",
+  "primary_metric": "paired holdout accuracy difference: mixup_only minus none",
+  "secondary_metric": "macro-F1, mixed+ordinary minus ordinary; NLL/ECE/Brier"
+}

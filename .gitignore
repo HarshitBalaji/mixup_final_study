@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Downloaded datasets
+workspace/data/
+
+# Individual training runs
+workspace/runs/
+
+# Model checkpoints
+*.pt
+*.pth
+*.ckpt
+*.onnx
+
+# Local archives
+*.zip
+*.tar.gz
+
+# IDE configuration
+.vscode/
+.idea/
+
+# Environment variables
+.env

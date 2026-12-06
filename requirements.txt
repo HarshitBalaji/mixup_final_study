@@ -1,0 +1,8 @@
+# Install a compatible CUDA PyTorch+torchvision pair separately if desired.
+torch>=2.2
+torchvision>=0.17
+numpy>=1.24,<3
+pandas>=2.0
+scipy>=1.10
+matplotlib>=3.7
+pytest>=7
